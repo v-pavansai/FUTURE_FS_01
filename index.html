@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pavan Sai | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <div class="nav-links">
+            <a href="#about">About</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <header>
+        <span class="hero-subtitle">B.Tech | AI & Data Science</span>
+        <h1>Hi, I'm Pavan Sai.</h1>
+        <p>A Full Stack Developer focused on building clean, data-driven web applications, efficient algorithms, and engaging digital experiences.</p>
+        <div class="hero-btns">
+            <a href="#projects" class="btn">View Projects</a>
+            <a href="#contact" class="btn btn-outline">Let's Talk</a>
+        </div>
+    </header>
+
+    <section id="about">
+        <h2 class="section-title">Technical Arsenal</h2>
+        <div class="skills-container">
+            <span class="skill-tag">Python</span>
+            <span class="skill-tag">Java</span>
+            <span class="skill-tag">C</span>
+            <span class="skill-tag">HTML5 & CSS3</span>
+            <span class="skill-tag">JavaScript</span>
+            <span class="skill-tag">Data Structures & Algorithms</span>
+        </div>
+        <p style="color: var(--text-light); max-width: 800px; font-size: 1.1rem;">
+            Currently pursuing my degree at VIIT, I bridge the gap between complex logic and sleek frontend design. Whether I'm developing intelligent AI models or building robust full-stack web applications, I build solutions that are scalable and user-focused.
+        </p>
+    </section>
+
+    <section id="projects" style="background-color: var(--bg-secondary);">
+        <h2 class="section-title">Projects</h2>
+        <div class="projects-grid">
+            
+            <div class="project-card">
+                <h3>Petcare (Web App)</h3>
+                <p>A comprehensive web application designed to streamline pet care management, helping users track health routines and access care resources seamlessly.</p>
+                <div class="project-tech">HTML &middot; CSS &middot; JavaScript</div>
+            </div>
+
+            <div class="project-card">
+                <h3>Weather Analysis</h3>
+                <p>A data-driven visualization project analyzing historical meteorological datasets to identify trends and predict local climate patterns.</p>
+                <div class="project-tech">Python &middot; Pandas &middot; Data Visualization</div>
+            </div>
+
+            <div class="project-card">
+                <h3>Smart Energy Dashboard</h3>
+                <p>A responsive, single-page application designed to monitor and visualize household energy consumption metrics in real-time.</p>
+                <div class="project-tech">HTML &middot; CSS &middot; Vanilla JS</div>
+            </div>
+            
+            <div class="project-card">
+                <h3>Smart Health Care AI</h3>
+                <p>An intelligent platform integrating AI to assist with predictive analytics and optimize modern healthcare delivery systems.</p>
+                <div class="project-tech">Python &middot; Machine Learning &middot; Data Science</div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2 class="section-title">Get In Touch</h2>
+        <div class="contact-container">
+            <div class="contact-text">
+                <p>I am currently looking for internship opportunities and freelance projects. Whether you have a question, a project idea, or just want to say hi, my inbox is always open.</p>
+            </div>
+            
+            <form id="contactForm" class="contact-form">
+                <input type="text" id="name" placeholder="Name" required>
+                <input type="email" id="email" placeholder="Email Address" required>
+                <textarea id="message" rows="6" placeholder="How can I help you?" required></textarea>
+                <button type="submit" class="btn" style="width: fit-content;">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Pavan Sai.</p>
+    </footer>
+<script>
+    document.getElementById('contactForm').addEventListener('submit', function(event) {
+        event.preventDefault(); 
+        
+        const name = document.getElementById('name').value;
+        const userEmail = document.getElementById('email').value;
+        const message = document.getElementById('message').value;
+
+
+        const targetEmail = 'example@gmail.com'; 
+        
+        const subject = encodeURIComponent(`Portfolio Inquiry from ${name}`);
+        const body = encodeURIComponent(`Name: ${name}\nEmail: ${userEmail}\n\nMessage:\n${message}`);
+
+
+        window.location.href = `mailto:${targetEmail}?subject=${subject}&body=${body}`;
+        
+        event.target.reset();
+    });
+</script>
+</body>
+</html>
